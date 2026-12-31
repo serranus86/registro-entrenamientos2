@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.1",
-  "apk": "entrenamientos-1.2.1.apk",
-  "sha256": "b0ef19494500b19f8eb854ba0aa7bda8706a331a0d872071d198c680c4ba92a7",
-  "notas": "Primera actualización desde dentro de la app."
+  "versionCode": 5,
+  "versionName": "1.3",
+  "apk": "entrenamientos-1.3.apk",
+  "sha256": "96cba38f11aeccad60e87049b9b99b6cc8b4432c978c215d5590e88b607aca1f",
+  "notas": "La barra del temporizador ya no queda tapada por el formulario."
 }
